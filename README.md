@@ -2,7 +2,7 @@
 
 Follow your local Codex and Claude Code sessions in one window. See what is running in Orbit, group projects by organisation, and open transcripts to review completed work.
 
-[Explore Flowman](https://flowman-control-panel.tshepo-mgaga.chatgpt.site) · [Download the latest build](https://github.com/qualipsolutions/flowman-control-panel-releases/releases/latest)
+[Explore Flowman](https://flowman-panel.qualipsolutions.co.za) · [Download the latest build](https://github.com/qualipsolutions/flowman-control-panel-releases/releases/latest)
 
 ## Install the test build
 
@@ -14,7 +14,7 @@ Use macOS 14 or newer on Apple silicon or Intel. Start at least one local Codex 
 2. In Terminal, change to the download folder and run `shasum -a 256 -c <checksum-file>`, substituting the downloaded checksum filename. Stop if the check fails.
 3. Mount the DMG and drag Flowman Control Panel to Applications. Open it and select a project. New sessions refresh automatically.
 
-To update, compare the version at the bottom right of the app with the latest release. Quit Flowman before replacing the installed copy.
+In version 0.1.0, quit Flowman and replace the app in Applications with a newer build from GitHub Releases. Starting with 0.1.1, click the version in the bottom-right corner or choose Check for Updates from the app menu. Flowman checks GitHub at launch and every 12 hours. You choose when to install and restart.
 
 ## What to expect
 
